@@ -75,11 +75,7 @@ Currently working as a **GET – Specification Consultant at Assa Abloy Opening 
 
 ---
 
-### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sreeyareddym&show_icons=true&theme=default" />
-</p>
 
 ---
 
