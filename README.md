@@ -11,7 +11,7 @@
 
 ### 🧭 About Me
 
-I am a Civil Engineering graduate from **Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad** (B.E., CGPA: 8.24) with hands-on experience spanning **cost estimation, structural design, geospatial analysis, and AI-driven infrastructure research**.
+I am a Civil Engineering graduate from **Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad** (B.E., CGPA: 8.27) with hands-on experience spanning **cost estimation, structural design, geospatial analysis, and AI-driven infrastructure research**.
 
 I am preparing to pursue a **Master's in Construction Management** in the USA, driven by a goal to bridge traditional civil engineering with data-driven and AI-powered project delivery.
 
@@ -71,14 +71,14 @@ Currently working as a **GET – Specification Consultant at Assa Abloy Opening 
 
 ### 🎓 Education
 
-**B.E. Civil Engineering** — CBIT Hyderabad, Osmania University | CGPA: 8.24 | 2021–2025
+**B.E. Civil Engineering** — CBIT Hyderabad, Osmania University | CGPA: 8.27 | 2021–2025
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sreeyareddym&show_icons=true&theme=default" />
 </p>
 
 ---
